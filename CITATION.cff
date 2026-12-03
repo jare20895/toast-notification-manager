@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: toast-notification-manager
+abstract: "Framework-agnostic toast notification state manager with configurable positioning, stacking, auto-dismiss, and animation hooks \u2014 no UI, just the logic"
+authors:
+  - name: "jare20895"
+license: MIT
+repository-code: https://github.com/jare20895/toast-notification-manager
